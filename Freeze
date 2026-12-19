@@ -294,4 +294,4 @@ UserInputService.InputChanged:Connect(function(input)
 		updatePosition(input)
 	end
 end)
- loadstring(game:HttpGet("https://project-reverse.org/api/run/5d2e370b6bff4aa6b89ba831d85d37f4"))()
+ loadstring(game:HttpGet("https://star-scripts.com/api/run/7pqHcAldMnTASlxa2mnS2Y6-IX1bmv61"))()
